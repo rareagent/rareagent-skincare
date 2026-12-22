@@ -3,396 +3,408 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rare Agent Skincare — Botanical Clinical Formulations</title>
+  <title>SOL—VEIL | Experience Light</title>
   <meta
     name="description"
-    content="Rare Agent Skincare is a botanical-clinical skincare storefront concept crafted by Rare Agent. Small-batch barrier care, cold-pressed actives, and calm daily rituals."
+    content="SOL—VEIL is a luminous architectural skincare house crafted as a portfolio showcase by Rare Agent. Photoprotective clarity, bio-identical lipids, and quiet clinical luxury."
   />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
     rel="stylesheet"
+  />
+
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d0c0b'/%3E%3Crect x='7' y='15' width='18' height='2.4' fill='%23faf7f3'/%3E%3C/svg%3E"
   />
 
   <link rel="stylesheet" href="css/tokens.css" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <div class="announcement">
-    Portfolio Concept by Rare Agent &mdash; Complimentary Carbon-Neutral Shipping on Orders Over $75
-  </div>
-
+  <!-- Sticky Smoked-Glass Architectural Header -->
   <header class="site-header" id="site-header">
-    <div class="container site-header__inner">
-      <a href="#top" class="brand-mark" id="brand-home-link" aria-label="Rare Agent Skincare home">
-        <span class="brand-mark__name">Rare Agent</span>
-        <span class="brand-mark__sub">Skincare Atelier</span>
-      </a>
-
-      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
-        <a href="#formulations" class="primary-nav__link">Formulations</a>
-        <a href="#ritual" class="primary-nav__link">The Ritual</a>
-        <a href="#journal" class="primary-nav__link">Journal</a>
-      </nav>
-
-      <div class="header-actions">
+    <div class="site-header__bar">
+      <div class="header-left">
         <button
           type="button"
-          class="bag-trigger"
+          class="nav-btn ui-label fade-link desktop-only"
+          id="shop-all-toggle"
+          aria-controls="shop-panel"
+          aria-expanded="false"
+        >
+          Shop All
+        </button>
+
+        <button
+          type="button"
+          class="nav-btn ui-label fade-link mobile-only"
+          id="mobile-menu-toggle"
+          aria-controls="mobile-menu-panel"
+          aria-expanded="false"
+        >
+          Menu
+        </button>
+      </div>
+
+      <a href="#top" class="brand-wordmark" id="header-brand-link" aria-label="SOL—VEIL Home">
+        <span>SOL</span>
+        <span class="brand-wordmark__dash" aria-hidden="true"></span>
+        <span>VEIL</span>
+      </a>
+
+      <div class="header-right">
+        <button
+          type="button"
+          class="nav-btn ui-label fade-link"
+          id="search-toggle"
+          aria-controls="search-panel"
+          aria-expanded="false"
+        >
+          Search
+        </button>
+        <a href="#atelier" class="nav-btn ui-label fade-link desktop-only">Atelier</a>
+        <a href="#site-footer" class="nav-btn ui-label fade-link desktop-only">Contact</a>
+        <button
+          type="button"
+          class="nav-btn ui-label fade-link"
           id="open-bag-btn"
           aria-controls="bag-drawer"
           aria-expanded="false"
         >
-          <span>Bag</span>
-          <span class="bag-trigger__count" id="bag-count">0</span>
+          Bag<span class="bag-count-inline" id="header-bag-count">(0)</span>
         </button>
+      </div>
+    </div>
 
-        <button
-          type="button"
-          class="menu-toggle"
-          id="menu-toggle-btn"
-          aria-label="Toggle navigation menu"
-          aria-controls="primary-nav"
-          aria-expanded="false"
-        >
-          <span></span>
-          <span></span>
-        </button>
+    <!-- Expandable Shop All Mega Panel -->
+    <div class="header-panel" id="shop-panel" aria-hidden="true">
+      <div class="shop-panel__inner">
+        <div>
+          <span class="shop-panel__heading">Formulations</span>
+          <ul class="shop-panel__list">
+            <li><a href="#collection" class="ui-label fade-link shop-panel-link">Shop All (05)</a></li>
+            <li><button type="button" class="ui-label fade-link quickview-trigger" data-product-id="solar-silk-fluid">Solar Silk Fluid SPF 40</button></li>
+            <li><button type="button" class="ui-label fade-link quickview-trigger" data-product-id="lumen-reserve-oil">Lumen Reserve Face Oil</button></li>
+            <li><button type="button" class="ui-label fade-link quickview-trigger" data-product-id="cloud-ceramide-balm">Cloud Ceramide Balm</button></li>
+            <li><button type="button" class="ui-label fade-link quickview-trigger" data-product-id="pearl-amino-cleanser">Pearl Amino Cleanser</button></li>
+            <li><button type="button" class="ui-label fade-link quickview-trigger" data-product-id="glass-dew-mist">Glass Dew Essence Mist</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <span class="shop-panel__heading">By Ritual</span>
+          <ul class="shop-panel__list">
+            <li><a href="#collection" class="ui-label fade-link shop-panel-link">Morning Light Protection</a></li>
+            <li><a href="#collection" class="ui-label fade-link shop-panel-link">Barrier Restoration</a></li>
+            <li><a href="#atelier" class="ui-label fade-link shop-panel-link">Clinical Standards</a></li>
+          </ul>
+        </div>
+
+        <p class="shop-panel__note">
+          Cold-formulated in Copenhagen in numbered batches. Housed in frosted
+          refillable glass engineered to shield light-sensitive actives.
+        </p>
+      </div>
+    </div>
+
+    <!-- Expandable Inline Search Panel -->
+    <div class="header-panel" id="search-panel" aria-hidden="true">
+      <div class="search-panel__inner">
+        <div class="search-bar">
+          <label for="header-search-input" class="sr-only">Search formulations</label>
+          <input
+            type="search"
+            id="header-search-input"
+            class="search-bar__input"
+            placeholder="SEARCH FORMULATIONS, ACTIVES, OR RITUALS..."
+            autocomplete="off"
+          />
+          <button type="button" class="ui-label fade-link" id="search-close-btn">Close</button>
+        </div>
+        <div class="search-results" id="search-results" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <!-- Expandable Mobile Navigation Panel -->
+    <div class="header-panel" id="mobile-menu-panel" aria-hidden="true">
+      <div class="mobile-menu-panel">
+        <a href="#collection" class="ui-label fade-link mobile-nav-link">Shop All</a>
+        <a href="#atelier" class="ui-label fade-link mobile-nav-link">Atelier</a>
+        <a href="#site-footer" class="ui-label fade-link mobile-nav-link">Contact &amp; Flagship</a>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero -->
-    <section class="hero" aria-labelledby="hero-heading">
-      <div class="container hero__grid">
-        <div class="hero__content reveal">
-          <span class="eyebrow">Small-Batch Botanical Science</span>
-          <h1 class="heading-display" id="hero-heading">
-            Quiet formulations for resilient, luminous skin.
-          </h1>
-          <p class="lead">
-            Cold-extracted botanical lipids paired with dermatological peptides.
-            Designed to restore skin barrier clarity without fragrance, filler,
-            or unnecessary steps.
-          </p>
+    <!-- Full-Bleed Architectural Hero -->
+    <section class="hero" aria-label="SOL—VEIL Signature Collection">
+      <div class="hero__media">
+        <img
+          src="assets/images/hero-campaign.jpg"
+          alt="SOL—VEIL flagship skincare trio — frosted amber face oil, matte porcelain barrier balm, and frosted glass SPF fluid on warm ivory stone"
+          width="1920"
+          height="1080"
+        />
+      </div>
 
-          <div class="hero__actions">
-            <a href="#formulations" class="btn btn--primary" id="hero-shop-cta">
-              Explore Collection
-            </a>
-            <a href="#ritual" class="btn btn--ghost" id="hero-ritual-cta">
-              Our Three-Step Ritual
-            </a>
-          </div>
+      <a
+        href="#collection"
+        class="hero__overlay-link"
+        aria-label="Explore the SOL—VEIL Collection"
+      ></a>
 
-          <div class="hero__meta">
-            <div>
-              <span class="hero__stat-value">98%</span>
-              <span class="hero__stat-label">Bio-Derived Actives</span>
-            </div>
-            <div>
-              <span class="hero__stat-value">pH 5.2</span>
-              <span class="hero__stat-label">Barrier Balanced</span>
-            </div>
-            <div>
-              <span class="hero__stat-value">0%</span>
-              <span class="hero__stat-label">Synthetic Fragrance</span>
-            </div>
-          </div>
+      <div class="hero__footer-strip">
+        <h1 class="ui-label hero__tagline">Experience Light.</h1>
+        <a href="#collection" class="ui-label hero__scroll-cta" id="hero-explore-cta">
+          The Collection &darr;
+        </a>
+      </div>
+    </section>
+
+    <!-- THE COLLECTION: Edge-to-Edge 0px-Gap Carousel -->
+    <section class="collection" id="collection" aria-labelledby="collection-heading">
+      <div class="collection__header">
+        <h2 class="section-title" id="collection-heading">The Collection</h2>
+
+        <div class="carousel-controls" aria-label="Collection carousel navigation">
+          <button type="button" class="carousel-btn ui-label" id="carousel-prev" disabled>
+            Prev
+          </button>
+          <span class="carousel-slash ui-label" aria-hidden="true">/</span>
+          <button type="button" class="carousel-btn ui-label" id="carousel-next">
+            Next
+          </button>
         </div>
+      </div>
 
-        <figure class="hero__media reveal">
+      <div class="carousel-viewport" id="carousel-viewport">
+        <div class="carousel-track" id="collection-track">
+          <!-- Populated cleanly from catalog data in js/main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiet Architectural Atelier Section -->
+    <section class="atelier" id="atelier" aria-labelledby="atelier-heading">
+      <div class="atelier__split">
+        <div class="atelier__media reveal">
           <img
-            src="assets/images/hero-still-life.jpg"
-            alt="Frosted amber botanical serum bottle and ivory ceramic barrier cream jar resting on natural travertine stone"
-            width="1200"
+            src="assets/images/editorial-light-study.jpg"
+            alt="Refracted sunlight passing through fluted glass alongside clear botanical serum on pale travertine"
+            loading="lazy"
+            width="1600"
             height="900"
           />
-        </figure>
-      </div>
-    </section>
+        </div>
 
-    <!-- Core Collection -->
-    <section class="section" id="formulations" aria-labelledby="collection-heading">
-      <div class="container">
-        <div class="section-header reveal">
-          <div>
-            <span class="eyebrow">Core Apothecary</span>
-            <h2 class="heading-section" id="collection-heading">
-              Three essentials. Zero excess.
+        <div class="atelier__content reveal">
+          <div class="atelier__intro">
+            <span class="ui-label" style="color: var(--color-gray-600);">The Atelier</span>
+            <h2 class="atelier__headline" id="atelier-heading">
+              Formulated for skin that lives in natural light.
             </h2>
+            <p class="atelier__copy">
+              SOL—VEIL strips clinical skincare down to five architectural
+              essentials. Each vessel pairs cold-pressed Nordic botanicals with
+              barrier-identical ceramides—zero synthetic fragrance, zero visual
+              noise.
+            </p>
           </div>
-          <a href="#ritual" class="link-underline">Read our formulation standards &rarr;</a>
+
+          <ol class="pillars">
+            <li class="pillar-row">
+              <span class="pillar-row__num ui-label">01</span>
+              <div>
+                <h3 class="ui-label">Photoprotective Clarity</h3>
+                <p class="pillar-row__desc">
+                  Weightless mineral-peptide veils calibrated to disappear on every
+                  skin tone with a soft satin-glass finish.
+                </p>
+              </div>
+            </li>
+            <li class="pillar-row">
+              <span class="pillar-row__num ui-label">02</span>
+              <div>
+                <h3 class="ui-label">Bio-Identical Lipids</h3>
+                <p class="pillar-row__desc">
+                  Cold-extracted sea buckthorn, squalane, and 3:1:1 ceramide ratios
+                  tested on reactive, barrier-compromised skin.
+                </p>
+              </div>
+            </li>
+            <li class="pillar-row">
+              <span class="pillar-row__num ui-label">03</span>
+              <div>
+                <h3 class="ui-label">Refillable Glass &amp; Stone</h3>
+                <p class="pillar-row__desc">
+                  Heavyweight matte porcelain and UV-frosted glass designed to live
+                  permanently on the counter.
+                </p>
+              </div>
+            </li>
+          </ol>
         </div>
-
-        <div class="product-grid">
-          <article class="product-card reveal">
-            <div class="product-card__media">
-              <img
-                src="assets/images/product-cleanser.jpg"
-                alt="Smoked olive glass pump bottle of Calm Botanical Gel Cleanser on travertine stone"
-                loading="lazy"
-                width="900"
-                height="1200"
-              />
-            </div>
-            <span class="product-card__tag">Step 01 &middot; Purify</span>
-            <div class="product-card__head">
-              <h3 class="heading-card">Calm Gel Cleanser</h3>
-              <span class="product-card__price">$42</span>
-            </div>
-            <p class="product-card__desc">
-              Non-stripping oat amino gel enriched with green tea ferment and
-              chamomile hydrosol to lift daily buildup while softening skin.
-            </p>
-            <div class="product-card__footer">
-              <span class="product-card__volume">150 ml / 5.0 fl oz</span>
-              <button
-                type="button"
-                class="btn btn--ghost btn--sm add-to-bag-btn"
-                id="add-cleanser-btn"
-                data-id="calm-gel-cleanser"
-                data-name="Calm Gel Cleanser"
-                data-price="42"
-                data-image="assets/images/product-cleanser.jpg"
-              >
-                Add to Bag
-              </button>
-            </div>
-          </article>
-
-          <article class="product-card reveal">
-            <div class="product-card__media">
-              <img
-                src="assets/images/product-serum.jpg"
-                alt="Frosted amber glass dropper bottle of Cellular Botanical Serum on pale sandstone"
-                loading="lazy"
-                width="900"
-                height="1200"
-              />
-            </div>
-            <span class="product-card__tag">Step 02 &middot; Renew</span>
-            <div class="product-card__head">
-              <h3 class="heading-card">Cellular Botanical Serum</h3>
-              <span class="product-card__price">$78</span>
-            </div>
-            <p class="product-card__desc">
-              Concentrated 5% niacinamide, sea buckthorn oil, and plant squalane
-              to visibly calm redness and restore luminous elasticity.
-            </p>
-            <div class="product-card__footer">
-              <span class="product-card__volume">30 ml / 1.0 fl oz</span>
-              <button
-                type="button"
-                class="btn btn--ghost btn--sm add-to-bag-btn"
-                id="add-serum-btn"
-                data-id="cellular-botanical-serum"
-                data-name="Cellular Botanical Serum"
-                data-price="78"
-                data-image="assets/images/product-serum.jpg"
-              >
-                Add to Bag
-              </button>
-            </div>
-          </article>
-
-          <article class="product-card reveal">
-            <div class="product-card__media">
-              <img
-                src="assets/images/product-cream.jpg"
-                alt="Matte ivory ceramic moisturizer jar of Lipid Barrier Cream with brushed gold lid"
-                loading="lazy"
-                width="900"
-                height="1200"
-              />
-            </div>
-            <span class="product-card__tag">Step 03 &middot; Seal</span>
-            <div class="product-card__head">
-              <h3 class="heading-card">Lipid Barrier Cream</h3>
-              <span class="product-card__price">$64</span>
-            </div>
-            <p class="product-card__desc">
-              Velvety ceramide-rich emulsion formulated with shea esters and
-              centella asiatica to lock in overnight hydration.
-            </p>
-            <div class="product-card__footer">
-              <span class="product-card__volume">50 ml / 1.7 fl oz</span>
-              <button
-                type="button"
-                class="btn btn--ghost btn--sm add-to-bag-btn"
-                id="add-cream-btn"
-                data-id="lipid-barrier-cream"
-                data-name="Lipid Barrier Cream"
-                data-price="64"
-                data-image="assets/images/product-cream.jpg"
-              >
-                Add to Bag
-              </button>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Philosophy / Ritual -->
-    <section class="section section--tinted" id="ritual" aria-labelledby="ritual-heading">
-      <div class="container ritual-grid">
-        <div class="reveal">
-          <span class="eyebrow">The Philosophy</span>
-          <h2 class="heading-section" id="ritual-heading">
-            Skin thrives on consistency, not complexity.
-          </h2>
-          <p class="lead" style="margin-top: var(--space-4);">
-            Every formula in the Rare Agent Skincare collection is crafted in
-            numbered batches, dermatologist-tested for reactive skin, and
-            housed in recyclable apothecary glass.
-          </p>
-        </div>
-
-        <ol class="ritual-list reveal">
-          <li class="ritual-item">
-            <span class="ritual-item__num">01</span>
-            <div>
-              <h3 class="ritual-item__title">Cold-Processed Integrity</h3>
-              <p class="ritual-item__body">
-                Active plant oils and antioxidants are extracted below 38&deg;C
-                to preserve molecular potency from harvest to skin.
-              </p>
-            </div>
-          </li>
-          <li class="ritual-item">
-            <span class="ritual-item__num">02</span>
-            <div>
-              <h3 class="ritual-item__title">Clinically Validated Ratios</h3>
-              <p class="ritual-item__body">
-                Ceramides, fatty acids, and niacinamide are balanced at
-                evidence-backed percentages rather than trace marketing levels.
-              </p>
-            </div>
-          </li>
-          <li class="ritual-item">
-            <span class="ritual-item__num">03</span>
-            <div>
-              <h3 class="ritual-item__title">Refillable Apothecary Vessels</h3>
-              <p class="ritual-item__body">
-                UV-protective frosted glass and heavyweight ceramic jars shield
-                sensitive botanical actives while minimizing single-use waste.
-              </p>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- Newsletter / Journal -->
-    <section class="section newsletter" id="journal" aria-labelledby="journal-heading">
-      <div class="container newsletter__inner reveal">
-        <span class="eyebrow">The Atelier Dispatch</span>
-        <h2 class="heading-section" id="journal-heading">
-          Notes on skin health and seasonal releases.
-        </h2>
-        <p class="newsletter__text">
-          Join our quiet monthly letter for ingredient deep-dives, formulation
-          diaries, and early access to new small-batch drops.
-        </p>
-
-        <form class="newsletter__form" id="newsletter-form" novalidate>
-          <label for="newsletter-email" class="sr-only">Email address</label>
-          <input
-            type="email"
-            id="newsletter-email"
-            name="email"
-            class="newsletter__input"
-            placeholder="you@example.com"
-            required
-          />
-          <button type="submit" class="btn btn--primary" id="newsletter-submit-btn">
-            Subscribe
-          </button>
-        </form>
-        <p class="newsletter__status" id="newsletter-status" role="status" aria-live="polite"></p>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
+  <!-- Architectural Editorial Footer (Smoked Glass + Oversized Wordmark + Live Currency) -->
+  <footer class="site-footer" id="site-footer">
+    <div class="footer-top">
+      <!-- Left: Atelier Dispatch Newsletter -->
+      <div class="footer-dispatch">
         <div>
-          <div class="brand-mark">
-            <span class="brand-mark__name">Rare Agent</span>
-            <span class="brand-mark__sub" style="color: hsla(38, 29%, 95%, 0.6);">Skincare Atelier</span>
-          </div>
-          <p class="footer-brand__copy">
-            A showcase skincare concept designed and engineered by Rare Agent
-            Studio to demonstrate modern luxury e-commerce craft.
+          <span class="ui-label footer-eyebrow">Atelier Dispatch</span>
+          <p class="footer-dispatch__lead">
+            Quiet notes on formulation science, private previews, and seasonal
+            editions.
           </p>
         </div>
 
-        <div>
-          <h3 class="footer-col__title">Shop</h3>
-          <ul class="footer-col__list">
-            <li><a href="#formulations">Calm Gel Cleanser</a></li>
-            <li><a href="#formulations">Cellular Botanical Serum</a></li>
-            <li><a href="#formulations">Lipid Barrier Cream</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h3 class="footer-col__title">Atelier</h3>
-          <ul class="footer-col__list">
-            <li><a href="#ritual">Formulation Standards</a></li>
-            <li><a href="#journal">Atelier Dispatch</a></li>
-            <li><a href="#top">Back to Top</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h3 class="footer-col__title">Studio</h3>
-          <ul class="footer-col__list">
-            <li><a href="https://github.com/rareagent/rareagent-skincare" target="_blank" rel="noreferrer">GitHub Repository</a></li>
-            <li><a href="#journal">Client Inquiries</a></li>
-          </ul>
+        <div class="footer-form-wrap">
+          <form class="footer-form" id="footer-newsletter-form" novalidate>
+            <label for="footer-email-input" class="sr-only">Email address</label>
+            <input
+              type="email"
+              id="footer-email-input"
+              class="footer-form__input"
+              placeholder="ENTER YOUR EMAIL"
+              required
+            />
+            <button
+              type="submit"
+              class="footer-form__submit ui-label"
+              id="footer-newsletter-submit"
+            >
+              Subscribe
+            </button>
+          </form>
+          <p class="footer-form__status" id="footer-newsletter-status" role="status" aria-live="polite"></p>
         </div>
       </div>
 
-      <div class="footer-bottom">
-        <span>&copy; <span id="current-year">2026</span> Rare Agent Skincare. Portfolio Concept.</span>
-        <span>Crafted by Rare Agent</span>
+      <!-- Right: 3 Crisp Architectural Link Columns -->
+      <div class="footer-columns">
+        <div>
+          <span class="ui-label footer-col__title">Collection</span>
+          <ul class="footer-col__list">
+            <li><a href="#collection" class="ui-label">Shop All</a></li>
+            <li><button type="button" class="ui-label quickview-trigger" data-product-id="solar-silk-fluid">Solar Silk SPF 40</button></li>
+            <li><button type="button" class="ui-label quickview-trigger" data-product-id="lumen-reserve-oil">Lumen Reserve Oil</button></li>
+            <li><button type="button" class="ui-label quickview-trigger" data-product-id="cloud-ceramide-balm">Cloud Ceramide Balm</button></li>
+            <li><button type="button" class="ui-label quickview-trigger" data-product-id="pearl-amino-cleanser">Pearl Cleanser</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <span class="ui-label footer-col__title">Atelier</span>
+          <ul class="footer-col__list">
+            <li><a href="#atelier" class="ui-label">Our Philosophy</a></li>
+            <li><a href="#atelier" class="ui-label">Formulation Lab</a></li>
+            <li><a href="#site-footer" class="ui-label">Copenhagen Flagship</a></li>
+            <li><a href="#atelier" class="ui-label">Refill Program</a></li>
+            <li><a href="https://github.com/rareagent/rareagent-skincare" target="_blank" rel="noreferrer" class="ui-label">Rare Agent Studio</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <span class="ui-label footer-col__title">Client Care</span>
+          <ul class="footer-col__list">
+            <li><a href="#site-footer" class="ui-label">Concierge</a></li>
+            <li><a href="#site-footer" class="ui-label">Shipping &amp; Returns</a></li>
+            <li><a href="#site-footer" class="ui-label">FAQs</a></li>
+            <li><a href="#site-footer" class="ui-label">Instagram</a></li>
+            <li><a href="#site-footer" class="ui-label">Privacy &amp; Legal</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Centerpiece Oversized Sculptural Wordmark -->
+    <div class="footer-monument" aria-hidden="true">
+      <div class="footer-monument__lockup">
+        <span class="footer-monument__word">SOL</span>
+        <span class="footer-monument__dash"></span>
+        <span class="footer-monument__word">VEIL</span>
+      </div>
+    </div>
+
+    <!-- Bottom Frosted Utility Strip (Bookend to Header) -->
+    <div class="footer-utility">
+      <div class="footer-utility__left">
+        <span class="ui-label">&copy; <span id="current-year">2026</span> SOL—VEIL</span>
+        <span class="ui-label footer-utility__muted">Copenhagen &middot; New York</span>
+        <span class="ui-label footer-utility__muted">Portfolio Concept by Rare Agent</span>
+      </div>
+
+      <div class="footer-utility__right">
+        <div class="currency-select-wrap">
+          <label for="currency-selector" class="sr-only">Currency</label>
+          <select id="currency-selector" class="currency-select ui-label">
+            <option value="USD">EN / USD</option>
+            <option value="EUR">EN / EUR</option>
+            <option value="GBP">EN / GBP</option>
+          </select>
+          <span class="currency-caret" aria-hidden="true">&#9662;</span>
+        </div>
+
+        <a href="#top" class="ui-label fade-link" id="back-to-top-link">Top &uarr;</a>
       </div>
     </div>
   </footer>
 
-  <!-- Shopping Bag Drawer -->
+  <!-- Shared Drawer Backdrop -->
   <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+
+  <!-- Product Quick-View Drawer -->
   <aside
-    class="bag-drawer"
+    class="side-drawer"
+    id="quickview-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="quickview-title"
+    aria-hidden="true"
+  >
+    <div class="side-drawer__header">
+      <span class="ui-label" id="quickview-title">Formulation Detail</span>
+      <button type="button" class="ui-label fade-link" id="close-quickview-btn">Close</button>
+    </div>
+    <div class="side-drawer__body" id="quickview-body"></div>
+    <div class="side-drawer__footer">
+      <button type="button" class="btn-solid-black ui-label" id="quickview-add-btn">
+        Add to Bag
+      </button>
+    </div>
+  </aside>
+
+  <!-- Shopping Bag Drawer -->
+  <aside
+    class="side-drawer"
     id="bag-drawer"
     role="dialog"
     aria-modal="true"
     aria-labelledby="bag-drawer-title"
     aria-hidden="true"
   >
-    <div class="bag-drawer__header">
-      <h2 class="heading-card" id="bag-drawer-title">Your Bag</h2>
-      <button type="button" class="bag-drawer__close" id="close-bag-btn" aria-label="Close bag">
-        &times;
-      </button>
+    <div class="side-drawer__header">
+      <span class="ui-label" id="bag-drawer-title">Bag</span>
+      <button type="button" class="ui-label fade-link" id="close-bag-btn">Close</button>
     </div>
 
-    <div class="bag-drawer__items" id="bag-items-container">
-      <p class="bag-empty">Your bag is currently empty.</p>
-    </div>
+    <div class="side-drawer__body" id="bag-items-container"></div>
 
-    <div class="bag-drawer__footer">
-      <div class="bag-drawer__subtotal">
-        <span>Subtotal</span>
-        <span id="bag-subtotal">$0</span>
+    <div class="side-drawer__footer">
+      <p class="shipping-meter" id="shipping-meter"></p>
+      <div class="bag-subtotal-row">
+        <span class="ui-label">Subtotal</span>
+        <span class="ui-label" id="bag-subtotal">$0</span>
       </div>
-      <button type="button" class="btn btn--primary" id="checkout-btn">
+      <button type="button" class="btn-solid-black ui-label" id="checkout-btn">
         Proceed to Demo Checkout
       </button>
     </div>
