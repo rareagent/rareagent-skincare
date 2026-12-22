@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rare Agent Skincare — Botanical Clinical Formulations</title>
+  <meta
+    name="description"
+    content="Rare Agent Skincare is a botanical-clinical skincare storefront concept crafted by Rare Agent. Small-batch barrier care, cold-pressed actives, and calm daily rituals."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="announcement">
+    Portfolio Concept by Rare Agent &mdash; Complimentary Carbon-Neutral Shipping on Orders Over $75
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="container site-header__inner">
+      <a href="#top" class="brand-mark" id="brand-home-link" aria-label="Rare Agent Skincare home">
+        <span class="brand-mark__name">Rare Agent</span>
+        <span class="brand-mark__sub">Skincare Atelier</span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#formulations" class="primary-nav__link">Formulations</a>
+        <a href="#ritual" class="primary-nav__link">The Ritual</a>
+        <a href="#journal" class="primary-nav__link">Journal</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="bag-trigger"
+          id="open-bag-btn"
+          aria-controls="bag-drawer"
+          aria-expanded="false"
+        >
+          <span>Bag</span>
+          <span class="bag-trigger__count" id="bag-count">0</span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle-btn"
+          aria-label="Toggle navigation menu"
+          aria-controls="primary-nav"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <span class="eyebrow">Small-Batch Botanical Science</span>
+          <h1 class="heading-display" id="hero-heading">
+            Quiet formulations for resilient, luminous skin.
+          </h1>
+          <p class="lead">
+            Cold-extracted botanical lipids paired with dermatological peptides.
+            Designed to restore skin barrier clarity without fragrance, filler,
+            or unnecessary steps.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#formulations" class="btn btn--primary" id="hero-shop-cta">
+              Explore Collection
+            </a>
+            <a href="#ritual" class="btn btn--ghost" id="hero-ritual-cta">
+              Our Three-Step Ritual
+            </a>
+          </div>
+
+          <div class="hero__meta">
+            <div>
+              <span class="hero__stat-value">98%</span>
+              <span class="hero__stat-label">Bio-Derived Actives</span>
+            </div>
+            <div>
+              <span class="hero__stat-value">pH 5.2</span>
+              <span class="hero__stat-label">Barrier Balanced</span>
+            </div>
+            <div>
+              <span class="hero__stat-value">0%</span>
+              <span class="hero__stat-label">Synthetic Fragrance</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero__media reveal">
+          <img
+            src="assets/images/hero-still-life.jpg"
+            alt="Frosted amber botanical serum bottle and ivory ceramic barrier cream jar resting on natural travertine stone"
+            width="1200"
+            height="900"
+          />
+        </figure>
+      </div>
+    </section>
+
+    <!-- Core Collection -->
+    <section class="section" id="formulations" aria-labelledby="collection-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="eyebrow">Core Apothecary</span>
+            <h2 class="heading-section" id="collection-heading">
+              Three essentials. Zero excess.
+            </h2>
+          </div>
+          <a href="#ritual" class="link-underline">Read our formulation standards &rarr;</a>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card reveal">
+            <div class="product-card__media">
+              <img
+                src="assets/images/product-cleanser.jpg"
+                alt="Smoked olive glass pump bottle of Calm Botanical Gel Cleanser on travertine stone"
+                loading="lazy"
+                width="900"
+                height="1200"
+              />
+            </div>
+            <span class="product-card__tag">Step 01 &middot; Purify</span>
+            <div class="product-card__head">
+              <h3 class="heading-card">Calm Gel Cleanser</h3>
+              <span class="product-card__price">$42</span>
+            </div>
+            <p class="product-card__desc">
+              Non-stripping oat amino gel enriched with green tea ferment and
+              chamomile hydrosol to lift daily buildup while softening skin.
+            </p>
+            <div class="product-card__footer">
+              <span class="product-card__volume">150 ml / 5.0 fl oz</span>
+              <button
+                type="button"
+                class="btn btn--ghost btn--sm add-to-bag-btn"
+                id="add-cleanser-btn"
+                data-id="calm-gel-cleanser"
+                data-name="Calm Gel Cleanser"
+                data-price="42"
+                data-image="assets/images/product-cleanser.jpg"
+              >
+                Add to Bag
+              </button>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-card__media">
+              <img
+                src="assets/images/product-serum.jpg"
+                alt="Frosted amber glass dropper bottle of Cellular Botanical Serum on pale sandstone"
+                loading="lazy"
+                width="900"
+                height="1200"
+              />
+            </div>
+            <span class="product-card__tag">Step 02 &middot; Renew</span>
+            <div class="product-card__head">
+              <h3 class="heading-card">Cellular Botanical Serum</h3>
+              <span class="product-card__price">$78</span>
+            </div>
+            <p class="product-card__desc">
+              Concentrated 5% niacinamide, sea buckthorn oil, and plant squalane
+              to visibly calm redness and restore luminous elasticity.
+            </p>
+            <div class="product-card__footer">
+              <span class="product-card__volume">30 ml / 1.0 fl oz</span>
+              <button
+                type="button"
+                class="btn btn--ghost btn--sm add-to-bag-btn"
+                id="add-serum-btn"
+                data-id="cellular-botanical-serum"
+                data-name="Cellular Botanical Serum"
+                data-price="78"
+                data-image="assets/images/product-serum.jpg"
+              >
+                Add to Bag
+              </button>
+            </div>
+          </article>
+
+          <article class="product-card reveal">
+            <div class="product-card__media">
+              <img
+                src="assets/images/product-cream.jpg"
+                alt="Matte ivory ceramic moisturizer jar of Lipid Barrier Cream with brushed gold lid"
+                loading="lazy"
+                width="900"
+                height="1200"
+              />
+            </div>
+            <span class="product-card__tag">Step 03 &middot; Seal</span>
+            <div class="product-card__head">
+              <h3 class="heading-card">Lipid Barrier Cream</h3>
+              <span class="product-card__price">$64</span>
+            </div>
+            <p class="product-card__desc">
+              Velvety ceramide-rich emulsion formulated with shea esters and
+              centella asiatica to lock in overnight hydration.
+            </p>
+            <div class="product-card__footer">
+              <span class="product-card__volume">50 ml / 1.7 fl oz</span>
+              <button
+                type="button"
+                class="btn btn--ghost btn--sm add-to-bag-btn"
+                id="add-cream-btn"
+                data-id="lipid-barrier-cream"
+                data-name="Lipid Barrier Cream"
+                data-price="64"
+                data-image="assets/images/product-cream.jpg"
+              >
+                Add to Bag
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy / Ritual -->
+    <section class="section section--tinted" id="ritual" aria-labelledby="ritual-heading">
+      <div class="container ritual-grid">
+        <div class="reveal">
+          <span class="eyebrow">The Philosophy</span>
+          <h2 class="heading-section" id="ritual-heading">
+            Skin thrives on consistency, not complexity.
+          </h2>
+          <p class="lead" style="margin-top: var(--space-4);">
+            Every formula in the Rare Agent Skincare collection is crafted in
+            numbered batches, dermatologist-tested for reactive skin, and
+            housed in recyclable apothecary glass.
+          </p>
+        </div>
+
+        <ol class="ritual-list reveal">
+          <li class="ritual-item">
+            <span class="ritual-item__num">01</span>
+            <div>
+              <h3 class="ritual-item__title">Cold-Processed Integrity</h3>
+              <p class="ritual-item__body">
+                Active plant oils and antioxidants are extracted below 38&deg;C
+                to preserve molecular potency from harvest to skin.
+              </p>
+            </div>
+          </li>
+          <li class="ritual-item">
+            <span class="ritual-item__num">02</span>
+            <div>
+              <h3 class="ritual-item__title">Clinically Validated Ratios</h3>
+              <p class="ritual-item__body">
+                Ceramides, fatty acids, and niacinamide are balanced at
+                evidence-backed percentages rather than trace marketing levels.
+              </p>
+            </div>
+          </li>
+          <li class="ritual-item">
+            <span class="ritual-item__num">03</span>
+            <div>
+              <h3 class="ritual-item__title">Refillable Apothecary Vessels</h3>
+              <p class="ritual-item__body">
+                UV-protective frosted glass and heavyweight ceramic jars shield
+                sensitive botanical actives while minimizing single-use waste.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Newsletter / Journal -->
+    <section class="section newsletter" id="journal" aria-labelledby="journal-heading">
+      <div class="container newsletter__inner reveal">
+        <span class="eyebrow">The Atelier Dispatch</span>
+        <h2 class="heading-section" id="journal-heading">
+          Notes on skin health and seasonal releases.
+        </h2>
+        <p class="newsletter__text">
+          Join our quiet monthly letter for ingredient deep-dives, formulation
+          diaries, and early access to new small-batch drops.
+        </p>
+
+        <form class="newsletter__form" id="newsletter-form" novalidate>
+          <label for="newsletter-email" class="sr-only">Email address</label>
+          <input
+            type="email"
+            id="newsletter-email"
+            name="email"
+            class="newsletter__input"
+            placeholder="you@example.com"
+            required
+          />
+          <button type="submit" class="btn btn--primary" id="newsletter-submit-btn">
+            Subscribe
+          </button>
+        </form>
+        <p class="newsletter__status" id="newsletter-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-mark">
+            <span class="brand-mark__name">Rare Agent</span>
+            <span class="brand-mark__sub" style="color: hsla(38, 29%, 95%, 0.6);">Skincare Atelier</span>
+          </div>
+          <p class="footer-brand__copy">
+            A showcase skincare concept designed and engineered by Rare Agent
+            Studio to demonstrate modern luxury e-commerce craft.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Shop</h3>
+          <ul class="footer-col__list">
+            <li><a href="#formulations">Calm Gel Cleanser</a></li>
+            <li><a href="#formulations">Cellular Botanical Serum</a></li>
+            <li><a href="#formulations">Lipid Barrier Cream</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Atelier</h3>
+          <ul class="footer-col__list">
+            <li><a href="#ritual">Formulation Standards</a></li>
+            <li><a href="#journal">Atelier Dispatch</a></li>
+            <li><a href="#top">Back to Top</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-col__title">Studio</h3>
+          <ul class="footer-col__list">
+            <li><a href="https://github.com/rareagent/rareagent-skincare" target="_blank" rel="noreferrer">GitHub Repository</a></li>
+            <li><a href="#journal">Client Inquiries</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year">2026</span> Rare Agent Skincare. Portfolio Concept.</span>
+        <span>Crafted by Rare Agent</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shopping Bag Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside
+    class="bag-drawer"
+    id="bag-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="bag-drawer-title"
+    aria-hidden="true"
+  >
+    <div class="bag-drawer__header">
+      <h2 class="heading-card" id="bag-drawer-title">Your Bag</h2>
+      <button type="button" class="bag-drawer__close" id="close-bag-btn" aria-label="Close bag">
+        &times;
+      </button>
+    </div>
+
+    <div class="bag-drawer__items" id="bag-items-container">
+      <p class="bag-empty">Your bag is currently empty.</p>
+    </div>
+
+    <div class="bag-drawer__footer">
+      <div class="bag-drawer__subtotal">
+        <span>Subtotal</span>
+        <span id="bag-subtotal">$0</span>
+      </div>
+      <button type="button" class="btn btn--primary" id="checkout-btn">
+        Proceed to Demo Checkout
+      </button>
+    </div>
+  </aside>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
